@@ -1,0 +1,18 @@
+Welcome to the solidus-coin wiki!
+list of nodes:
+addnode=167.86.113.100:8200
+addnode=176.9.20.214:8200
+addnode=34.229.162.75:8200
+addnode=34.228.77.79:8200
+addnode=45.76.176.95:8200
+addnode=178.18.241.95:8200
+addnode=[2a01:e0a:847:d1d0:145b:f098:47a3:4061]:8200
+addnode=[2a02:c207:2052:9725::1]:8200
+addnode=34.235.151.115:8200
+addnode=54.90.166.254:8200
+addnode=3.91.50.151:8200
+addnode=54.205.176.49:8200
+addnode=34.224.214.221:8200
+addnode=54.234.114.109:8200
+addnode=52.87.185.97:8200
+addnode=[2a01:4f9:2a:27e3::19]:8200
