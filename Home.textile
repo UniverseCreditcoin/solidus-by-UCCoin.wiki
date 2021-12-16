@@ -5,9 +5,9 @@ xSLDS comes from EX-SLDS and xSolidus comes from EX-Solidus.
 
 xSLDS parameters:
 premined 1: 200.000 xSLDS -- for us
-DGRjg83DsfAiqtPDnpYGavQNzZ2aGQyoK7
+D8hHfpEL3SHGonYCxFPuBJz2vDh79Rrqyw
 premined 2: 3000000 xSLDS -- for swap (POB)
-D6uhmcgo9vrHsvv9JNRSG8PLfotaFi6yPo
+DMYEqfDh1qP715JfX6cDKuFWh6EWEJVV9G
 maxim supply: 100.000.000 xSLDS
 **MN collateral:**
 **8000 xSLDS up to block 700.000 then 20.000 xSLDS**
@@ -21,7 +21,7 @@ maxim supply: 100.000.000 xSLDS
 Address letter: D
 RPC port: 18300
 Masternode port: 18200
-Confirmations: 10
+Confirmations: 6
 linux wallet
 windows wallet
 No macOS wallet
