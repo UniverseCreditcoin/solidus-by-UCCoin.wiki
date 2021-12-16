@@ -1,4 +1,4 @@
-   
+1.    
 xSLDS it is a clone of SLDS. Solidus team has performed an exit-scam, deleting Discord account,Twitter account, Main site and Solidus Exchange, without any prior announce OR compensations. So, many people who has believed in SLDS, own now just a worthless long row of numbers.
 
 xSLDS comes from EX-SLDS and xSolidus comes from EX-Solidus.
